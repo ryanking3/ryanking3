@@ -8,17 +8,6 @@ Building secure AI systems, scalable wireless infrastructure, and industrial sof
 
 ---
 
-## About
-
-```txt
-Secure Local LLM Sanitization
-Scalable Cell-Free Massive MIMO Systems
-Oil & Gas Industry Solutions
-Distributed Systems Engineering
-```
-
----
-
 ## Current Work
 
 * Developing secure local inference and LLM sanitization pipelines
