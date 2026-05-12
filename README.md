@@ -2,10 +2,6 @@
 
 ### Software Engineer · Belfast, UK
 
-Building secure AI systems, scalable wireless infrastructure, and industrial software solutions.
-
-[Website](https://ryanking.online) • [LinkedIn](https://linkedin.com/in/ryank1ng) • [X](https://x.com/1c3yy)
-
 ---
 
 ## Current Work
